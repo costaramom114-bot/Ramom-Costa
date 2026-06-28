@@ -1,0 +1,6 @@
+{
+  "name": "Falta Quanto?",
+  "description": "Gerencie suas notas e prazos de forma simples, segura e inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
